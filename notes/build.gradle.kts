@@ -9,7 +9,9 @@ plugins {
 
 android {
     namespace = "org.prauga.notes"
-
+    buildFeatures{
+        buildConfig = true
+    }
     defaultConfig {
         applicationId = "org.prauga.notes"
         versionCode = rootProject.extra["notes.versionCode"] as Int

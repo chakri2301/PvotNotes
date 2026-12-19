@@ -10,6 +10,7 @@
     <string name="quick_note">Quick note</string>
     <string name="add_note">Add note</string>
     <string name="search">Search</string>
+    <string name="about">About</string>
     <string name="search_notes">Search notes</string>
     <string name="show_as_list">Show as list</string>
     <string name="show_as_grid">Show as grid</string>
@@ -48,4 +49,21 @@
     <string name="cancel">Cancel</string>
     <string name="delete_note_title">Delete this note?</string>
     <string name="delete_note_message">It will be removed from this device.</string>
+    <string name="app_desc">Notes is a clean, private place for everything you want to keep: lists, ideas, plans and drafts.Write in Markdown, read it formatted
+• Headings, bold, italic, strikethrough, code, quotes, numbered and bulleted lists, and links
+• Notes open formatted; tap the text or the pencil to edit
+• Checklists: write "- [ ] item" and tick it straight in the note
+• Everything saves as you type,Find things fast
+• Search the titles and text of all your notes as you type
+• Tags: add as many as you like and filter the list by one
+• Colours to make notes stand out
+        • Collections to keep work and personal notes apart
+• Grid or list view. Quick to capture
+• A quick note field at the top of the list
+• Share text or a link from any app into a new note
+• Share any note out as text
+• A "New note" shortcut on your home screen. Private and open
+• No ads, no accounts, no tracking
+• No internet permission: your notes stay on your phone
+• Free and open source under the Apache-2.0 licence: github.com/PVOT-OSS/Notes</string>
 </resources>

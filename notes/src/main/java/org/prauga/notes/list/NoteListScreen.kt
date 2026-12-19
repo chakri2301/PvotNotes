@@ -70,6 +70,7 @@ internal fun NoteListScreen(
     onOpenNote: (Long) -> Unit,
     onNewNote: (Long?) -> Unit,
     onOpenCollections: () -> Unit,
+    onOpenAbout: () -> Unit
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     when (val current = state) {
@@ -87,6 +88,7 @@ internal fun NoteListScreen(
                 onOpenNote,
                 onNewNote,
                 onOpenCollections,
+                onOpenAbout
             )
     }
 }
@@ -98,6 +100,7 @@ private fun NoteListScaffold(
     onOpenNote: (Long) -> Unit,
     onNewNote: (Long?) -> Unit,
     onOpenCollections: () -> Unit,
+    onOpenAbout: () -> Unit
 ) {
     BackHandler(enabled = state.searching) { onEvent(NoteListEvent.SetSearching(false)) }
     val gridState = rememberLazyStaggeredGridState()
@@ -115,6 +118,11 @@ private fun NoteListScaffold(
                     icon = painterResource(R.drawable.ic_search),
                     contentDescription = stringResource(R.string.search),
                     onClick = { onEvent(NoteListEvent.SetSearching(!state.searching)) },
+                )
+                PvotTopBarAction(
+                    icon = painterResource(com.prauga.pvot.designsystem.R.drawable.pvot_ic_user),
+                    contentDescription = stringResource(R.string.about),
+                    onClick = onOpenAbout,
                 )
                 PvotTopBarAction(
                     icon =
